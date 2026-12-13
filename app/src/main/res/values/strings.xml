@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Klax Clone</string>
+    <string name="hud_player_one">PLAYER 1</string>
+    <string name="hud_high_score">HIGH SCORE</string>
+    <string name="title_klax">KLAX</string>
+    <string name="wave_label_format">WAVE %d</string>
+    <string name="wave_drops_format">%d DROPS</string>
+    <string name="wave_bonus_drops_format">+%1$dK • %2$d DROPS</string>
+    <string name="action_start_wave">START %s</string>
+    <string name="start_notice_format">Wave %d ready — let\'s pick paddle controls next!</string>
+    <string name="cabinet_drop_meter">DROP METER</string>
+    <string name="cabinet_wave">WAVE</string>
+    <string name="cabinet_klaxs">KLAXS</string>
+    <string name="cabinet_to_go">TO GO</string>
+</resources>
